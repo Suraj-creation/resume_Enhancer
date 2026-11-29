@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Résumé Enhancer project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Paper organizer separating a résumé into editable sections" width="220">
 </p>
 
 <h1 align="center">Résumé Enhancer</h1>
